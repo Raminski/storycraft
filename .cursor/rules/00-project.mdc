@@ -1,0 +1,12 @@
+---
+description: StoryCraft product and architecture guardrails
+alwaysApply: true
+---
+
+- Read `AGENTS.md` before substantial work.
+- Treat files in `docs/` as product and architecture source material.
+- Plan before editing when work spans multiple systems.
+- Prefer the smallest complete vertical slice.
+- Do not silently change product behaviour, data ownership, or architecture.
+- Preserve the local demo mode unless a task explicitly removes it.
+- Finish by listing changed files, checks run, limitations, and next task.

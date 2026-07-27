@@ -1,0 +1,2 @@
+import type { DailyQuest, Exercise } from '@/types/domain';
+export function buildDailyQuests(exercises:Exercise[],day=new Date()):DailyQuest[]{ const seed=Number(day.toISOString().slice(0,10).replaceAll('-','')); return exercises.slice().sort((a,b)=>((a.id.length*seed)%97)-((b.id.length*seed)%97)).slice(0,3).map((e,i)=>({id:`${day.toISOString().slice(0,10)}-${i}`,title:i===0?'Train your weakest skill':i===1?'Try a constraint drill':'Complete a focused scene',description:e.title,exerciseId:e.id,bonusXp:[10,8,12][i]!,completed:false})); }

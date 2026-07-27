@@ -1,0 +1,18 @@
+---
+description: Testing and completion requirements
+globs:
+  - "**/*.{ts,tsx,sql,json}"
+alwaysApply: false
+---
+
+Before declaring work complete:
+
+- Run TypeScript checks.
+- Run affected tests.
+- Inspect the final diff.
+- Check for exposed secrets.
+- Check loading, empty, and error states.
+- Check user-writing preservation.
+- Review RLS when persistence changes.
+- Review idempotency when XP or rewards change.
+- State anything not tested manually.

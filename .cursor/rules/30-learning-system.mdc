@@ -1,0 +1,20 @@
+---
+description: Adaptive curriculum, progression, and exercise rules
+globs:
+  - "features/academy/**/*"
+  - "features/exercises/**/*"
+  - "features/progression/**/*"
+  - "lib/daily-lesson*"
+  - "lib/scoring*"
+  - "seed/**/*"
+alwaysApply: false
+---
+
+- Every exercise trains one clear primary skill.
+- Difficulty reflects the cognitive task, not merely word count.
+- Adaptive selection balances weakness, review, readiness, and variety.
+- Do not repeatedly prescribe only the user's weakest skill.
+- Mastery values are estimated learning signals.
+- Reward revision only when meaningful work occurred.
+- Prevent progression systems from rewarding low-effort repeated submissions.
+- Keep selection and scoring logic deterministic where tests need repeatability.

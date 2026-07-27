@@ -1,0 +1,20 @@
+---
+description: Supabase data, authentication, and security rules
+globs:
+  - "supabase/**/*"
+  - "lib/supabase*"
+  - "features/**/repositories/**/*"
+  - "features/**/services/**/*"
+alwaysApply: false
+---
+
+- Never expose a service-role key in the client.
+- Enable and test Row Level Security for user-owned data.
+- Derive user identity from the authenticated session.
+- Treat XP, streaks, mastery, achievements, and rewards as server-owned.
+- Rewarded operations must be idempotent.
+- Prefer transactional RPC functions for multi-table reward updates.
+- Never edit a deployed migration; create a new migration.
+- Validate every Edge Function input.
+- Do not log complete user submissions.
+- Return safe public errors while keeping diagnostic detail server-side.

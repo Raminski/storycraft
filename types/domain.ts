@@ -1,0 +1,12 @@
+export const SKILLS = ["observation","showing","imagery","dialogue","character","emotion","conflict","subtext","voice","pacing","scene","worldbuilding"] as const;
+export type Skill = (typeof SKILLS)[number];
+export type Difficulty = 1|2|3|4|5;
+export type ExerciseMode = 'rewrite'|'micro-scene'|'analysis'|'constraint'|'revision'|'boss';
+export type Exercise = { id:string; slug:string; title:string; targetSkill:Skill; secondarySkills:Skill[]; difficulty:Difficulty; mode:ExerciseMode; objective:string; prompt:string; constraints:string[]; minimumWords:number; maximumWords:number; estimatedMinutes:number; xpBase:number; active:boolean; lessonId:string; };
+export type SkillPath = { skill:Skill; title:string; description:string; icon:string; order:number; prerequisite?:Skill; };
+export type SkillProgress = { skill:Skill; signal:number; xp:number; level:number; mastery:number; dueAt?:string; attempts:number; };
+export type WritingDNA = Record<Skill, number>;
+export type RubricScore = { skill:Skill; score:number; evidence:string; nextStep:string };
+export type CoachingFeedback = { summary:string; strengths:{label:string;evidence:string}[]; priorityImprovement:{label:string;explanation:string}; revisionQuestion:string; rubric:RubricScore[]; constraintAdherence:number; clarity:number; xp:number; };
+export type DailyQuest = { id:string; title:string; description:string; exerciseId:string; bonusXp:number; completed:boolean };
+export type PromptSeed = { character:string; setting:string; desire:string; obstacle:string; object:string; emotionalTurn:string };

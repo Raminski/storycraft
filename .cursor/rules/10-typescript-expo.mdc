@@ -1,0 +1,21 @@
+---
+description: Expo, React Native, and TypeScript implementation rules
+globs:
+  - "app/**/*.{ts,tsx}"
+  - "components/**/*.{ts,tsx}"
+  - "features/**/*.{ts,tsx}"
+  - "lib/**/*.{ts,tsx}"
+  - "types/**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+- Use strict TypeScript and avoid `any`.
+- Keep business logic outside route and screen components.
+- Prefer small composable components.
+- Account for iOS, Android, and web.
+- Add accessible labels and roles to interactive controls.
+- Preserve draft content through loading and failure states.
+- Do not introduce platform-specific behaviour without a safe fallback.
+- Use Expo-compatible libraries.
+- Add loading, empty, and error states where applicable.
+- Run the TypeScript check after changes.

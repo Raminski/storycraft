@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "StoryCraft",
+    "slug": "storycraft",
+    "scheme": "storycraft",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.storycraft"
+    },
+    "android": {
+      "package": "com.yourcompany.storycraft"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    }
+  }
+}

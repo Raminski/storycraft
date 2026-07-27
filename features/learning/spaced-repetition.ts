@@ -1,0 +1,1 @@
+export function nextReviewDate(mastery:number, successful:boolean, now=new Date()){ const days=!successful?1:mastery<30?2:mastery<60?4:mastery<80?8:16; const d=new Date(now); d.setDate(d.getDate()+days); return d.toISOString(); }

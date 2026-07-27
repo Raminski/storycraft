@@ -1,0 +1,19 @@
+---
+description: Creative-writing lesson and exercise content standards
+globs:
+  - "seed/**/*"
+  - "content/**/*"
+  - "docs/CONTENT_AUTHORING_GUIDE.md"
+alwaysApply: false
+---
+
+- Every exercise must have a teachable purpose.
+- Prompts should allow multiple valid interpretations.
+- Constraints should train the target skill rather than feel arbitrary.
+- Avoid cultural stereotypes and cliché-heavy prompts.
+- Use varied genres, relationships, settings, and emotional situations.
+- Do not require graphic, sexual, or traumatic content.
+- Include a rubric that can be applied consistently.
+- Prefer concise mobile-friendly instructions.
+- Beginner exercises must not assume advanced terminology.
+- Do not request imitation of a living author's style.

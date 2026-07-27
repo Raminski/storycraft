@@ -1,0 +1,596 @@
+[
+  {
+    "id": "demo-observation-1",
+    "slug": "observation-1",
+    "title": "The Room Remembers",
+    "targetSkill": "observation",
+    "secondarySkills": [],
+    "difficulty": 1,
+    "mode": "micro-scene",
+    "objective": "Practise observation through focused deliberate practice.",
+    "prompt": "Describe a room through traces left by someone who has gone.",
+    "constraints": [
+      "Use three concrete objects",
+      "Do not name an emotion",
+      "Do not explain why they left"
+    ],
+    "minimumWords": 80,
+    "maximumWords": 150,
+    "estimatedMinutes": 4,
+    "xpBase": 11,
+    "active": true,
+    "lessonId": "observation-foundations"
+  },
+  {
+    "id": "demo-observation-2",
+    "slug": "observation-2",
+    "title": "Unremarkable Object",
+    "targetSkill": "observation",
+    "secondarySkills": [],
+    "difficulty": 2,
+    "mode": "constraint",
+    "objective": "Practise observation through focused deliberate practice.",
+    "prompt": "Make a bus ticket feel important through exact observation.",
+    "constraints": [
+      "No backstory",
+      "Use texture and wear",
+      "Exactly one comparison"
+    ],
+    "minimumWords": 70,
+    "maximumWords": 120,
+    "estimatedMinutes": 3,
+    "xpBase": 14,
+    "active": true,
+    "lessonId": "observation-foundations"
+  },
+  {
+    "id": "demo-showing-1",
+    "slug": "showing-1",
+    "title": "Nerves Without Nervous",
+    "targetSkill": "showing",
+    "secondarySkills": [],
+    "difficulty": 1,
+    "mode": "rewrite",
+    "objective": "Practise showing through focused deliberate practice.",
+    "prompt": "Rewrite “Mara was nervous before the interview” as a short scene.",
+    "constraints": [
+      "Do not use nervous, anxious, worried or afraid",
+      "Use action and one sensory detail"
+    ],
+    "minimumWords": 50,
+    "maximumWords": 100,
+    "estimatedMinutes": 3,
+    "xpBase": 11,
+    "active": true,
+    "lessonId": "showing-foundations"
+  },
+  {
+    "id": "demo-showing-2",
+    "slug": "showing-2",
+    "title": "The Unwelcome Guest",
+    "targetSkill": "showing",
+    "secondarySkills": [
+      "subtext"
+    ],
+    "difficulty": 2,
+    "mode": "micro-scene",
+    "objective": "Practise showing through focused deliberate practice.",
+    "prompt": "Show that a host wants a visitor to leave while remaining polite.",
+    "constraints": [
+      "Do not state the host’s desire",
+      "Include one repeated action"
+    ],
+    "minimumWords": 100,
+    "maximumWords": 180,
+    "estimatedMinutes": 5,
+    "xpBase": 14,
+    "active": true,
+    "lessonId": "showing-foundations"
+  },
+  {
+    "id": "demo-imagery-1",
+    "slug": "imagery-1",
+    "title": "The Dark Kitchen",
+    "targetSkill": "imagery",
+    "secondarySkills": [],
+    "difficulty": 2,
+    "mode": "constraint",
+    "objective": "Practise imagery through focused deliberate practice.",
+    "prompt": "Describe a kitchen during a power cut.",
+    "constraints": [
+      "No visual details",
+      "Use sound, touch and smell"
+    ],
+    "minimumWords": 90,
+    "maximumWords": 160,
+    "estimatedMinutes": 5,
+    "xpBase": 14,
+    "active": true,
+    "lessonId": "imagery-foundations"
+  },
+  {
+    "id": "demo-imagery-2",
+    "slug": "imagery-2",
+    "title": "Weather of Hope",
+    "targetSkill": "imagery",
+    "secondarySkills": [
+      "emotion"
+    ],
+    "difficulty": 2,
+    "mode": "constraint",
+    "objective": "Practise imagery through focused deliberate practice.",
+    "prompt": "Describe hope as weather without using the word hope.",
+    "constraints": [
+      "Avoid clichés",
+      "Include a change in temperature"
+    ],
+    "minimumWords": 60,
+    "maximumWords": 110,
+    "estimatedMinutes": 3,
+    "xpBase": 14,
+    "active": true,
+    "lessonId": "imagery-foundations"
+  },
+  {
+    "id": "demo-dialogue-1",
+    "slug": "dialogue-1",
+    "title": "The Borrowed Coat",
+    "targetSkill": "dialogue",
+    "secondarySkills": [
+      "subtext",
+      "conflict"
+    ],
+    "difficulty": 2,
+    "mode": "micro-scene",
+    "objective": "Practise dialogue through focused deliberate practice.",
+    "prompt": "Two people discuss a borrowed coat, but the real argument is about trust.",
+    "constraints": [
+      "Dialogue only",
+      "Maximum two speech tags",
+      "Each character wants something"
+    ],
+    "minimumWords": 120,
+    "maximumWords": 220,
+    "estimatedMinutes": 6,
+    "xpBase": 14,
+    "active": true,
+    "lessonId": "dialogue-foundations"
+  },
+  {
+    "id": "demo-dialogue-2",
+    "slug": "dialogue-2",
+    "title": "Power Shift",
+    "targetSkill": "dialogue",
+    "secondarySkills": [
+      "conflict"
+    ],
+    "difficulty": 3,
+    "mode": "constraint",
+    "objective": "Practise dialogue through focused deliberate practice.",
+    "prompt": "Write eight lines of dialogue in which control passes from one speaker to the other.",
+    "constraints": [
+      "Exactly eight spoken lines",
+      "No threats",
+      "The shift must be clear"
+    ],
+    "minimumWords": 70,
+    "maximumWords": 140,
+    "estimatedMinutes": 4,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "dialogue-foundations"
+  },
+  {
+    "id": "demo-character-1",
+    "slug": "character-1",
+    "title": "Three Witnesses",
+    "targetSkill": "character",
+    "secondarySkills": [
+      "voice"
+    ],
+    "difficulty": 2,
+    "mode": "constraint",
+    "objective": "Practise character through focused deliberate practice.",
+    "prompt": "Describe the same dragon landing from the viewpoints of a child, a tired soldier and a tax clerk.",
+    "constraints": [
+      "Three short paragraphs",
+      "Facts stay consistent",
+      "Distinct diction"
+    ],
+    "minimumWords": 120,
+    "maximumWords": 210,
+    "estimatedMinutes": 6,
+    "xpBase": 14,
+    "active": true,
+    "lessonId": "character-foundations"
+  },
+  {
+    "id": "demo-character-2",
+    "slug": "character-2",
+    "title": "Choice Under Pressure",
+    "targetSkill": "character",
+    "secondarySkills": [
+      "conflict"
+    ],
+    "difficulty": 2,
+    "mode": "micro-scene",
+    "objective": "Practise character through focused deliberate practice.",
+    "prompt": "A character finds a wallet containing more money than they earn in a month. Reveal character through the next sixty seconds.",
+    "constraints": [
+      "No biography",
+      "Include one hesitation",
+      "End with a choice"
+    ],
+    "minimumWords": 120,
+    "maximumWords": 200,
+    "estimatedMinutes": 6,
+    "xpBase": 14,
+    "active": true,
+    "lessonId": "character-foundations"
+  },
+  {
+    "id": "demo-emotion-1",
+    "slug": "emotion-1",
+    "title": "Grief in the Groceries",
+    "targetSkill": "emotion",
+    "secondarySkills": [
+      "showing"
+    ],
+    "difficulty": 2,
+    "mode": "micro-scene",
+    "objective": "Practise emotion through focused deliberate practice.",
+    "prompt": "Write grief through a character unpacking groceries after a funeral.",
+    "constraints": [
+      "Do not use sad, grief, tears or funeral",
+      "Focus on ordinary actions"
+    ],
+    "minimumWords": 100,
+    "maximumWords": 180,
+    "estimatedMinutes": 5,
+    "xpBase": 14,
+    "active": true,
+    "lessonId": "emotion-foundations"
+  },
+  {
+    "id": "demo-emotion-2",
+    "slug": "emotion-2",
+    "title": "Emotion Ladder",
+    "targetSkill": "emotion",
+    "secondarySkills": [
+      "pacing",
+      "voice"
+    ],
+    "difficulty": 3,
+    "mode": "constraint",
+    "objective": "Practise emotion through focused deliberate practice.",
+    "prompt": "Write three versions of a delayed train: mild irritation, anger, then panic.",
+    "constraints": [
+      "Same facts in each version",
+      "Change rhythm and detail",
+      "Label only the sections"
+    ],
+    "minimumWords": 150,
+    "maximumWords": 240,
+    "estimatedMinutes": 7,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "emotion-foundations"
+  },
+  {
+    "id": "demo-conflict-1",
+    "slug": "conflict-1",
+    "title": "Stay or Go",
+    "targetSkill": "conflict",
+    "secondarySkills": [
+      "dialogue"
+    ],
+    "difficulty": 2,
+    "mode": "micro-scene",
+    "objective": "Practise conflict through focused deliberate practice.",
+    "prompt": "One character must leave tonight; the other needs them to stay.",
+    "constraints": [
+      "Give both valid reasons",
+      "No physical violence",
+      "End with a changed situation"
+    ],
+    "minimumWords": 160,
+    "maximumWords": 260,
+    "estimatedMinutes": 7,
+    "xpBase": 14,
+    "active": true,
+    "lessonId": "conflict-foundations"
+  },
+  {
+    "id": "demo-conflict-2",
+    "slug": "conflict-2",
+    "title": "The Last Seat",
+    "targetSkill": "conflict",
+    "secondarySkills": [
+      "character"
+    ],
+    "difficulty": 3,
+    "mode": "micro-scene",
+    "objective": "Practise conflict through focused deliberate practice.",
+    "prompt": "Three strangers need the final seat on an evacuation vehicle.",
+    "constraints": [
+      "Each has leverage",
+      "No villain",
+      "The decision costs someone"
+    ],
+    "minimumWords": 180,
+    "maximumWords": 300,
+    "estimatedMinutes": 9,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "conflict-foundations"
+  },
+  {
+    "id": "demo-subtext-1",
+    "slug": "subtext-1",
+    "title": "Congratulations",
+    "targetSkill": "subtext",
+    "secondarySkills": [
+      "dialogue"
+    ],
+    "difficulty": 3,
+    "mode": "micro-scene",
+    "objective": "Practise subtext through focused deliberate practice.",
+    "prompt": "Two former friends congratulate each other at an awards ceremony.",
+    "constraints": [
+      "Neither mentions their falling-out",
+      "At least one sincere line",
+      "Use an object as a pressure point"
+    ],
+    "minimumWords": 130,
+    "maximumWords": 220,
+    "estimatedMinutes": 6,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "subtext-foundations"
+  },
+  {
+    "id": "demo-subtext-2",
+    "slug": "subtext-2",
+    "title": "The Question Not Asked",
+    "targetSkill": "subtext",
+    "secondarySkills": [
+      "dialogue",
+      "conflict"
+    ],
+    "difficulty": 3,
+    "mode": "micro-scene",
+    "objective": "Practise subtext through focused deliberate practice.",
+    "prompt": "A detective interviews someone who knows more than they admit.",
+    "constraints": [
+      "No direct accusation",
+      "Use one silence",
+      "End on an apparently harmless question"
+    ],
+    "minimumWords": 140,
+    "maximumWords": 240,
+    "estimatedMinutes": 7,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "subtext-foundations"
+  },
+  {
+    "id": "demo-voice-1",
+    "slug": "voice-1",
+    "title": "One Event, Three Voices",
+    "targetSkill": "voice",
+    "secondarySkills": [
+      "character"
+    ],
+    "difficulty": 3,
+    "mode": "constraint",
+    "objective": "Practise voice through focused deliberate practice.",
+    "prompt": "Narrate a missed wedding from a romantic, a cynic and a child.",
+    "constraints": [
+      "Three paragraphs",
+      "No repeated opening structure",
+      "Distinct sentence rhythms"
+    ],
+    "minimumWords": 150,
+    "maximumWords": 240,
+    "estimatedMinutes": 7,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "voice-foundations"
+  },
+  {
+    "id": "demo-voice-2",
+    "slug": "voice-2",
+    "title": "Unreliable Postcard",
+    "targetSkill": "voice",
+    "secondarySkills": [
+      "subtext"
+    ],
+    "difficulty": 3,
+    "mode": "micro-scene",
+    "objective": "Practise voice through focused deliberate practice.",
+    "prompt": "Write a postcard from someone insisting their disastrous holiday is wonderful.",
+    "constraints": [
+      "First person",
+      "Understatement only",
+      "Include three concrete contradictions"
+    ],
+    "minimumWords": 100,
+    "maximumWords": 170,
+    "estimatedMinutes": 5,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "voice-foundations"
+  },
+  {
+    "id": "demo-pacing-1",
+    "slug": "pacing-1",
+    "title": "The Door",
+    "targetSkill": "pacing",
+    "secondarySkills": [
+      "voice"
+    ],
+    "difficulty": 3,
+    "mode": "rewrite",
+    "objective": "Practise pacing through focused deliberate practice.",
+    "prompt": "Someone opens a door. Write the moment first as comedy, then as horror.",
+    "constraints": [
+      "Same action and setting",
+      "Use sentence length deliberately"
+    ],
+    "minimumWords": 140,
+    "maximumWords": 220,
+    "estimatedMinutes": 6,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "pacing-foundations"
+  },
+  {
+    "id": "demo-pacing-2",
+    "slug": "pacing-2",
+    "title": "Ten Seconds",
+    "targetSkill": "pacing",
+    "secondarySkills": [
+      "scene"
+    ],
+    "difficulty": 3,
+    "mode": "constraint",
+    "objective": "Practise pacing through focused deliberate practice.",
+    "prompt": "Expand ten seconds before a glass falls from a table into 180–240 words.",
+    "constraints": [
+      "Do not use slow-motion language",
+      "Include three attention shifts"
+    ],
+    "minimumWords": 180,
+    "maximumWords": 240,
+    "estimatedMinutes": 7,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "pacing-foundations"
+  },
+  {
+    "id": "demo-scene-1",
+    "slug": "scene-1",
+    "title": "Goal, Obstacle, Turn",
+    "targetSkill": "scene",
+    "secondarySkills": [
+      "conflict",
+      "dialogue"
+    ],
+    "difficulty": 3,
+    "mode": "micro-scene",
+    "objective": "Practise scene through focused deliberate practice.",
+    "prompt": "A baker needs a neighbour’s oven before sunrise, but the neighbour refuses.",
+    "constraints": [
+      "Establish goal early",
+      "Escalate twice",
+      "End with a meaningful turn"
+    ],
+    "minimumWords": 220,
+    "maximumWords": 360,
+    "estimatedMinutes": 10,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "scene-foundations"
+  },
+  {
+    "id": "demo-scene-2",
+    "slug": "scene-2",
+    "title": "Revision Diagnosis",
+    "targetSkill": "scene",
+    "secondarySkills": [
+      "emotion",
+      "conflict"
+    ],
+    "difficulty": 4,
+    "mode": "revision",
+    "objective": "Practise scene through focused deliberate practice.",
+    "prompt": "Write a short scene, then add a final sentence explaining what changed for the viewpoint character.",
+    "constraints": [
+      "Clear scene goal",
+      "One irreversible choice",
+      "Final sentence is reflection"
+    ],
+    "minimumWords": 220,
+    "maximumWords": 340,
+    "estimatedMinutes": 10,
+    "xpBase": 20,
+    "active": true,
+    "lessonId": "scene-foundations"
+  },
+  {
+    "id": "demo-worldbuilding-1",
+    "slug": "worldbuilding-1",
+    "title": "Law in the Teacup",
+    "targetSkill": "worldbuilding",
+    "secondarySkills": [
+      "scene"
+    ],
+    "difficulty": 3,
+    "mode": "micro-scene",
+    "objective": "Practise worldbuilding through focused deliberate practice.",
+    "prompt": "Reveal one unusual law of an invented society through a tea shop transaction.",
+    "constraints": [
+      "No exposition paragraph",
+      "The law must create inconvenience",
+      "Include a local term understood by context"
+    ],
+    "minimumWords": 160,
+    "maximumWords": 260,
+    "estimatedMinutes": 7,
+    "xpBase": 17,
+    "active": true,
+    "lessonId": "worldbuilding-foundations"
+  },
+  {
+    "id": "demo-worldbuilding-2",
+    "slug": "worldbuilding-2",
+    "title": "Cost of Magic",
+    "targetSkill": "worldbuilding",
+    "secondarySkills": [
+      "conflict"
+    ],
+    "difficulty": 4,
+    "mode": "micro-scene",
+    "objective": "Practise worldbuilding through focused deliberate practice.",
+    "prompt": "Show a common magical service and the price people pay for using it.",
+    "constraints": [
+      "No encyclopaedic explanation",
+      "Cost is not money",
+      "Include one person who refuses"
+    ],
+    "minimumWords": 180,
+    "maximumWords": 300,
+    "estimatedMinutes": 9,
+    "xpBase": 20,
+    "active": true,
+    "lessonId": "worldbuilding-foundations"
+  },
+  {
+    "id": "demo-scene-3",
+    "slug": "scene-3",
+    "title": "Foundations Boss",
+    "targetSkill": "scene",
+    "secondarySkills": [
+      "dialogue",
+      "subtext",
+      "conflict",
+      "emotion"
+    ],
+    "difficulty": 5,
+    "mode": "boss",
+    "objective": "Practise scene through focused deliberate practice.",
+    "prompt": "Write a complete scene where a character wants an apology from someone who refuses to give it.",
+    "constraints": [
+      "250–400 words",
+      "Use subtext",
+      "Include a sensory motif",
+      "End with a power shift"
+    ],
+    "minimumWords": 250,
+    "maximumWords": 400,
+    "estimatedMinutes": 11,
+    "xpBase": 23,
+    "active": true,
+    "lessonId": "scene-foundations"
+  }
+]

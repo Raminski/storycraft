@@ -1,0 +1,1 @@
+import { View,StyleSheet,type ViewProps } from 'react-native'; import { theme } from '@/constants/theme'; export function Card(p:ViewProps){return <View {...p} style={[s.card,p.style]}/>}; const s=StyleSheet.create({card:{backgroundColor:theme.colours.card,borderColor:theme.colours.line,borderWidth:1,borderRadius:theme.radius.lg,padding:18,gap:10}});

@@ -1,0 +1,13 @@
+---
+description: StoryCraft engineering rules
+alwaysApply: true
+---
+- Preserve the learning loop: focused practice, feedback, learner revision, progression.
+- Use strict TypeScript; do not add `any` except narrow third-party icon boundaries.
+- Keep UI, domain engines, repositories and infrastructure separate.
+- Never expose OpenAI or service-role secrets in Expo public environment variables.
+- All cloud writes affecting XP or mastery must be transactional and server-authoritative.
+- Do not let AI write a complete learner submission; coach with evidence and questions.
+- Store no creative-writing text in analytics.
+- Build accessible mobile-first screens that also work on web.
+- Prefer small tested pure functions for scoring, selection and spaced repetition.

@@ -1,0 +1,97 @@
+[
+  {
+    "skill": "observation",
+    "title": "Observation",
+    "description": "Notice precise, revealing details.",
+    "icon": "eye",
+    "order": 1
+  },
+  {
+    "skill": "showing",
+    "title": "Show, Don’t Tell",
+    "description": "Turn labels into observable evidence.",
+    "icon": "film",
+    "order": 2,
+    "prerequisite": "observation"
+  },
+  {
+    "skill": "imagery",
+    "title": "Sensory Imagery",
+    "description": "Build vivid experience through the senses.",
+    "icon": "sparkles",
+    "order": 3,
+    "prerequisite": "observation"
+  },
+  {
+    "skill": "dialogue",
+    "title": "Dialogue",
+    "description": "Write purposeful, natural exchanges.",
+    "icon": "chatbubbles",
+    "order": 4,
+    "prerequisite": "showing"
+  },
+  {
+    "skill": "character",
+    "title": "Character",
+    "description": "Reveal identity through choice and behaviour.",
+    "icon": "person",
+    "order": 5,
+    "prerequisite": "showing"
+  },
+  {
+    "skill": "emotion",
+    "title": "Emotion",
+    "description": "Create feeling without naming it.",
+    "icon": "heart",
+    "order": 6,
+    "prerequisite": "imagery"
+  },
+  {
+    "skill": "conflict",
+    "title": "Conflict",
+    "description": "Place incompatible wants under pressure.",
+    "icon": "flash",
+    "order": 7,
+    "prerequisite": "character"
+  },
+  {
+    "skill": "subtext",
+    "title": "Subtext",
+    "description": "Let meaning live beneath the words.",
+    "icon": "layers",
+    "order": 8,
+    "prerequisite": "dialogue"
+  },
+  {
+    "skill": "voice",
+    "title": "Voice",
+    "description": "Control diction, rhythm and worldview.",
+    "icon": "mic",
+    "order": 9,
+    "prerequisite": "character"
+  },
+  {
+    "skill": "pacing",
+    "title": "Pacing",
+    "description": "Shape reading speed and narrative pressure.",
+    "icon": "speedometer",
+    "order": 10,
+    "prerequisite": "conflict"
+  },
+  {
+    "skill": "scene",
+    "title": "Scene Craft",
+    "description": "Combine goal, obstacle, turn and consequence.",
+    "icon": "construct",
+    "order": 11,
+    "prerequisite": "pacing"
+  },
+  {
+    "skill": "worldbuilding",
+    "title": "Worldbuilding",
+    "description": "Make invented worlds specific and consequential.",
+    "icon": "globe",
+    "order": 12,
+    "prerequisite": "scene"
+  }
+]
